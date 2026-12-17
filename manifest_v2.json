@@ -5,13 +5,12 @@
     "name": "羊了个羊",
     "description": "完全免费。由HazeNoTea制作的经典羊了个羊游戏。\n\n点击三个一样的卡片即可消除，快来一起拯救羊群吧！\n\n不同设备性能表现不同，实测RW6、米环10Pro、10可以享受丝滑的动画，米环9Pro、9有点卡，建议关闭动画。",
     "preview": [
-      "media/封面.png",
       "media/宣传图_1.png",
-      "media/宣传图_2.png",
+      "media/宣传图_2.webp",
       "media/宣传图_3.png"
     ],
     "icon": "media/方logo.png",
-    "cover": "media/封面.png",
+    "cover": "media/封面.webp",
     "author": [
       {
         "name": "HazeNoTea",
@@ -22,10 +21,14 @@
   "links": [],
   "downloads": {
     "xmrw5": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.hazenotea.sheepmatch.watch.release.1.1.0.rpk",
-      "versionCode": 2,
+      "version": "1.2.0",
+      "file_name": "downloads/com.hazenotea.sheepmatch.watch.release.1.2.0.rpk",
+      "versionCode": 5,
       "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "1. 对原来的关卡进行排序\n2. 关卡解锁机制\n3. 新增10个关卡"
+        },
         {
           "version": "1.1.0",
           "content": "新增5个关卡\n羊羊装扮上线"
@@ -33,10 +36,14 @@
       ]
     },
     "xmrw5xring": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.hazenotea.sheepmatch.watch.release.1.1.0.rpk",
-      "versionCode": 2,
+      "version": "1.2.0",
+      "file_name": "downloads/com.hazenotea.sheepmatch.watch.release.1.2.0.rpk",
+      "versionCode": 5,
       "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "1. 对原来的关卡进行排序\n2. 关卡解锁机制\n3. 新增10个关卡"
+        },
         {
           "version": "1.1.0",
           "content": "新增5个关卡\n羊羊装扮上线"
@@ -44,10 +51,14 @@
       ]
     },
     "xmrw6": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.hazenotea.sheepmatch.watch.release.1.1.0.rpk",
-      "versionCode": 2,
+      "version": "1.2.0",
+      "file_name": "downloads/com.hazenotea.sheepmatch.watch.release.1.2.0.rpk",
+      "versionCode": 5,
       "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "1. 对原来的关卡进行排序\n2. 关卡解锁机制\n3. 新增10个关卡"
+        },
         {
           "version": "1.1.0",
           "content": "新增5个关卡\n羊羊装扮上线"
@@ -55,10 +66,14 @@
       ]
     },
     "xmb10": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.hazenotea.sheepmatch.watch.release.1.1.0.rpk",
-      "versionCode": 2,
+      "version": "1.2.0",
+      "file_name": "downloads/com.hazenotea.sheepmatch.watch.release.1.2.0.rpk",
+      "versionCode": 5,
       "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "1. 对原来的关卡进行排序\n2. 关卡解锁机制\n3. 新增10个关卡"
+        },
         {
           "version": "1.1.0",
           "content": "新增5个关卡\n羊羊装扮上线"
@@ -66,10 +81,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.hazenotea.sheepmatch.watch.release.1.1.0.rpk",
-      "versionCode": 2,
+      "version": "1.2.0",
+      "file_name": "downloads/com.hazenotea.sheepmatch.watch.release.1.2.0.rpk",
+      "versionCode": 5,
       "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "1. 对原来的关卡进行排序\n2. 关卡解锁机制\n3. 新增10个关卡"
+        },
         {
           "version": "1.1.0",
           "content": "新增5个关卡\n羊羊装扮上线"
@@ -77,10 +96,14 @@
       ]
     },
     "xmb10p": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.hazenotea.sheepmatch.watch.release.1.1.0.rpk",
-      "versionCode": 2,
+      "version": "1.2.0",
+      "file_name": "downloads/com.hazenotea.sheepmatch.watch.release.1.2.0.rpk",
+      "versionCode": 5,
       "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "1. 对原来的关卡进行排序\n2. 关卡解锁机制\n3. 新增10个关卡"
+        },
         {
           "version": "1.1.0",
           "content": "新增5个关卡\n羊羊装扮上线"
@@ -88,10 +111,14 @@
       ]
     },
     "xmb11": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.hazenotea.sheepmatch.watch.release.1.1.0.rpk",
-      "versionCode": 2,
+      "version": "1.2.0",
+      "file_name": "downloads/com.hazenotea.sheepmatch.watch.release.1.2.0.rpk",
+      "versionCode": 5,
       "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "1. 对原来的关卡进行排序\n2. 关卡解锁机制\n3. 新增10个关卡"
+        },
         {
           "version": "1.1.0",
           "content": "新增5个关卡\n羊羊装扮上线"
@@ -99,10 +126,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.hazenotea.sheepmatch.watch.release.1.1.0.rpk",
-      "versionCode": 2,
+      "version": "1.2.0",
+      "file_name": "downloads/com.hazenotea.sheepmatch.watch.release.1.2.0.rpk",
+      "versionCode": 5,
       "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "1. 对原来的关卡进行排序\n2. 关卡解锁机制\n3. 新增10个关卡"
+        },
         {
           "version": "1.1.0",
           "content": "新增5个关卡\n羊羊装扮上线"
@@ -110,10 +141,14 @@
       ]
     },
     "xmb9": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.hazenotea.sheepmatch.watch.release.1.1.0.rpk",
-      "versionCode": 2,
+      "version": "1.2.0",
+      "file_name": "downloads/com.hazenotea.sheepmatch.watch.release.1.2.0.rpk",
+      "versionCode": 5,
       "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "1. 对原来的关卡进行排序\n2. 关卡解锁机制\n3. 新增10个关卡"
+        },
         {
           "version": "1.1.0",
           "content": "新增5个关卡\n羊羊装扮上线"
@@ -121,10 +156,14 @@
       ]
     },
     "xmb9p": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.hazenotea.sheepmatch.watch.release.1.1.0.rpk",
-      "versionCode": 2,
+      "version": "1.2.0",
+      "file_name": "downloads/com.hazenotea.sheepmatch.watch.release.1.2.0.rpk",
+      "versionCode": 5,
       "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "1. 对原来的关卡进行排序\n2. 关卡解锁机制\n3. 新增10个关卡"
+        },
         {
           "version": "1.1.0",
           "content": "新增5个关卡\n羊羊装扮上线"
@@ -132,10 +171,14 @@
       ]
     },
     "xmws4xring": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.hazenotea.sheepmatch.watch.release.1.1.0.rpk",
-      "versionCode": 2,
+      "version": "1.2.0",
+      "file_name": "downloads/com.hazenotea.sheepmatch.watch.release.1.2.0.rpk",
+      "versionCode": 5,
       "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "1. 对原来的关卡进行排序\n2. 关卡解锁机制\n3. 新增10个关卡"
+        },
         {
           "version": "1.1.0",
           "content": "新增5个关卡\n羊羊装扮上线"
@@ -143,10 +186,14 @@
       ]
     },
     "xmws441": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.hazenotea.sheepmatch.watch.release.1.1.0.rpk",
-      "versionCode": 2,
+      "version": "1.2.0",
+      "file_name": "downloads/com.hazenotea.sheepmatch.watch.release.1.2.0.rpk",
+      "versionCode": 5,
       "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "1. 对原来的关卡进行排序\n2. 关卡解锁机制\n3. 新增10个关卡"
+        },
         {
           "version": "1.1.0",
           "content": "新增5个关卡\n羊羊装扮上线"
@@ -154,10 +201,14 @@
       ]
     },
     "xmws4": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.hazenotea.sheepmatch.watch.release.1.1.0.rpk",
-      "versionCode": 2,
+      "version": "1.2.0",
+      "file_name": "downloads/com.hazenotea.sheepmatch.watch.release.1.2.0.rpk",
+      "versionCode": 5,
       "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "1. 对原来的关卡进行排序\n2. 关卡解锁机制\n3. 新增10个关卡"
+        },
         {
           "version": "1.1.0",
           "content": "新增5个关卡\n羊羊装扮上线"
